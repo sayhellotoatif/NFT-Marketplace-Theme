@@ -1,0 +1,61 @@
+MIT License
+
+Copyright (c) 2025 NFT Marketplace Theme
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ADDITIONAL TERMS:
+
+1. COMMERCIAL USE: This theme may be used for commercial projects without 
+   additional licensing fees.
+
+2. ATTRIBUTION: While not required, attribution is appreciated. You may 
+   include a link back to the original theme source.
+
+3. SUPPORT: This software is provided as-is. While documentation is 
+   provided, no warranty or ongoing support is guaranteed.
+
+4. MODIFICATIONS: You are free to modify this theme to suit your needs. 
+   Modified versions do not need to be open source.
+
+5. DISTRIBUTION: You may distribute this theme, but the original license 
+   must remain intact.
+
+6. THIRD-PARTY LIBRARIES: This theme includes dependencies (React, Vite, 
+   Tailwind CSS, etc.) which are subject to their own licenses. Please 
+   respect the licensing terms of all included dependencies.
+
+---
+
+INCLUDED LIBRARIES AND THEIR LICENSES:
+
+React: MIT License - https://github.com/facebook/react/blob/main/LICENSE
+Vite: MIT License - https://github.com/vitejs/vite/blob/main/LICENSE
+Tailwind CSS: MIT License - https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE
+Lucide React: ISC License - https://github.com/lucide-icons/lucide/blob/main/LICENSE
+PostCSS: MIT License - https://github.com/postcss/postcss/blob/main/LICENSE
+Autoprefixer: MIT License - https://github.com/postcss/autoprefixer/blob/main/LICENSE
+
+---
+
+For questions about licensing, please contact: support@nft-marketplace-theme.com
+
+Last updated: September 2025

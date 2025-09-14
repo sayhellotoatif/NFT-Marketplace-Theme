@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Marketplace Theme - Setup Guide</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        .header {
+            background: linear-gradient(135deg, #0C66EE 0%, #52B788 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+        .header p {
+            margin: 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .section {
+            background: white;
+            margin-bottom: 20px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #0C66EE;
+            border-bottom: 2px solid #D6E5FF;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #0C66EE;
+        }
+        .step-number {
+            display: inline-block;
+            background: #0C66EE;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .code {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+        .file-structure {
+            background: #2d3748;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #ffeaa7;
+            margin: 15px 0;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #c3e6cb;
+            margin: 15px 0;
+        }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #52B788;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .tech-item {
+            background: #0C66EE;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎨 NFT Marketplace Theme</h1>
+        <p>Complete Setup & Customization Guide</p>
+    </div>
+
+    <div class="section">
+        <h2>🚀 Quick Start</h2>
+        <div class="step">
+            <span class="step-number">1</span>
+            <strong>Download Files:</strong> Get all theme files and organize them in the recommended structure
+        </div>
+        <div class="step">
+            <span class="step-number">2</span>
+            <strong>Install Dependencies:</strong> Run <code>npm install</code> in the ThemeFiles directory
+        </div>
+        <div class="step">
+            <span class="step-number">3</span>
+            <strong>Start Development:</strong> Run <code>npm run dev</code> and open http://localhost:5173
+        </div>
+        <div class="step">
+            <span class="step-number">4</span>
+            <strong>Customize:</strong> Edit components, colors, and content to match your needs
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📋 Requirements</h2>
+        <div class="tech-stack">
+            <span class="tech-item">Node.js 16+</span>
+            <span class="tech-item">npm 7+</span>
+            <span class="tech-item">Modern Browser</span>
+        </div>
+        
+        <div class="warning">
+            <strong>⚠️ Important:</strong> Make sure you have Node.js version 16 or higher installed. You can check your version with <code>node --version</code>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🗂️ File Structure</h2>
+        <div class="file-structure">
+NFT-Marketplace-Theme/
+│
+├── Documentation/
+│   └── index.html                    (This guide)
+│
+├── ThemeFiles/
+│   ├── src/
+│   │   ├── app/                      (Pages & routing)
+│   │   ├── components/nft/           (React components)
+│   │   └── utils/                    (Helper functions)
+│   ├── public/                       (Static assets)
+│   ├── package.json                  (Dependencies)
+│   ├── vite.config.js               (Build config)
+│   ├── tailwind.config.js           (Styling)
+│   ├── postcss.config.js            (CSS processing)
+│   ├── index.html                    (Main template)
+│   └── README.md                     (Detailed docs)
+│
+├── changelog.txt
+├── license.txt
+└── structure.txt                     (Organization guide)
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>⚙️ Installation Steps</h2>
+        
+        <div class="step">
+            <span class="step-number">1</span>
+            <strong>Create Project Folder</strong>
+            <div class="code">mkdir NFT-Marketplace-Theme
+cd NFT-Marketplace-Theme</div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">2</span>
+            <strong>Download & Extract Files</strong>
+            <p>Download all files from the provided package and organize according to the structure above</p>
+        </div>
+
+        <div class="step">
+            <span class="step-number">3</span>
+            <strong>Navigate to Theme Directory</strong>
+            <div class="code">cd ThemeFiles</div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">4</span>
+            <strong>Install Dependencies</strong>
+            <div class="code">npm install</div>
+            <div class="warning">This may take a few minutes on first run</div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">5</span>
+            <strong>Start Development Server</strong>
+            <div class="code">npm run dev</div>
+            <div class="success">✅ Open http://localhost:5173 in your browser</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🎨 Key Features</h2>
+        <div class="feature-list">
+            <div class="feature-item">
+                <strong>🖥️ Responsive Design</strong><br>
+                Works perfectly on all screen sizes
+            </div>
+            <div class="feature-item">
+                <strong>⚡ Fast Performance</strong><br>
+                Built with Vite for lightning-fast builds
+            </div>
+            <div class="feature-item">
+                <strong>🎭 Interactive Elements</strong><br>
+                Modals, dropdowns, hover effects
+            </div>
+            <div class="feature-item">
+                <strong>📊 Sample Data</strong><br>
+                Realistic NFT marketplace content
+            </div>
+            <div class="feature-item">
+                <strong>🎨 Customizable</strong><br>
+                Easy to modify colors and layout
+            </div>
+            <div class="feature-item">
+                <strong>♿ Accessible</strong><br>
+                ARIA labels and keyboard navigation
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🛠️ Technology Stack</h2>
+        <div class="tech-stack">
+            <span class="tech-item">React 18</span>
+            <span class="tech-item">Vite 4</span>
+            <span class="tech-item">Tailwind CSS</span>
+            <span class="tech-item">Lucide Icons</span>
+            <span class="tech-item">PostCSS</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🎨 Customization</h2>
+        
+        <h3>Colors</h3>
+        <p>Edit the color palette in <code>tailwind.config.js</code>:</p>
+        <div class="code">colors: {
+  primary: '#0C66EE',           // Main blue
+  'primary-light': '#D6E5FF',  // Light backgrounds
+  'primary-accent': '#52B788', // Green charts
+  // ... customize as needed
+}</div>
+
+        <h3>Layout & Components</h3>
+        <p>Main components are located in <code>src/components/nft/</code>:</p>
+        <ul>
+            <li><strong>NFTDashboard.jsx</strong> - Main dashboard container</li>
+            <li><strong>Header.jsx</strong> - Top navigation and search</li>
+            <li><strong>LeftSidebar.jsx</strong> - Icon navigation menu</li>
+            <li><strong>RightSidebar.jsx</strong> - Finance card and history</li>
+            <li><strong>MainContent.jsx</strong> - Hero section and NFT grid</li>
+        </ul>
+
+        <h3>Sample Data</h3>
+        <p>Replace the sample data directly in the component files with your own NFT data, images, and content.</p>
+    </div>
+
+    <div class="section">
+        <h2>🚀 Production Build</h2>
+        <div class="step">
+            <span class="step-number">1</span>
+            <strong>Create Production Build</strong>
+            <div class="code">npm run build</div>
+        </div>
+        <div class="step">
+            <span class="step-number">2</span>
+            <strong>Preview Build (Optional)</strong>
+            <div class="code">npm run preview</div>
+        </div>
+        <div class="step">
+            <span class="step-number">3</span>
+            <strong>Deploy</strong>
+            <p>Upload the <code>dist/</code> folder to your web hosting service</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🔧 Troubleshooting</h2>
+        
+        <div class="warning">
+            <strong>Common Issues:</strong>
+            <ul>
+                <li><strong>"Module not found"</strong> - Run <code>npm install</code> again</li>
+                <li><strong>"Port already in use"</strong> - Try <code>npm run dev -- --port 5174</code></li>
+                <li><strong>"Command not found"</strong> - Make sure Node.js is properly installed</li>
+                <li><strong>Styles not loading</strong> - Check Tailwind configuration</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📞 Support</h2>
+        <p>If you need help:</p>
+        <ul>
+            <li>Check the detailed README.md file</li>
+            <li>Review the structure.txt for file organization</li>
+            <li>Ensure all files are in the correct directories</li>
+            <li>Verify Node.js and npm versions meet requirements</li>
+        </ul>
+        
+        <div class="success">
+            <strong>🎉 You're all set!</strong> Your NFT marketplace theme is ready to customize and deploy.
+        </div>
+    </div>
+</body>
+</html>
